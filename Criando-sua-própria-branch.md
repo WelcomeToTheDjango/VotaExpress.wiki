@@ -27,3 +27,5 @@ Não se assuste o comando é bem simples, veja um exemplo de onde eu vou fazer u
 ```bash
 git checkout -b lopes_feat/models
 ```
+
+O comando acima automaticamente cria uma branch e muda diretamente pra ela por causa do parâmetro `-b`, você já pode iniciar suas contribuições normalmente a partir desta etapa.

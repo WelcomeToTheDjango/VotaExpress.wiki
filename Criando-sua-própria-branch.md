@@ -17,3 +17,13 @@ Agora você deve encontrar um output parecido com esse:
 ![terminal-image](https://github.com/WelcomeToTheDjango/VotaExpress/assets/97265556/a03b745d-ed27-42f7-bd8a-aa6952879189)
 
 > O `*` indica em qual branch você está atualmente, nesse caso quando o comando `git branch` foi executado eles listou as branch atuais e indicou que a dev estava selecionada, do jeito que esperamos.
+
+### Criando uma branch pra você
+
+Tudo já está configurado para você começar a contribuir com as últimas alterações feita pelos outros membros, para isso você precisa criar uma branch para você identificando, seu nome, que tipo de contribuição será e onde do código sua alterações estão afetando.
+
+Não se assuste o comando é bem simples, veja um exemplo de onde eu vou fazer um commit com meu nome ele é uma `feature` e afetará os models
+
+```bash
+git checkout -b lopes_feat/models
+```

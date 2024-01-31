@@ -25,3 +25,5 @@ Após rodar esses comandos você deve ver uma tela como essa abaixo:
 ![image](https://github.com/WelcomeToTheDjango/VotaExpress/assets/97265556/2d98ccb8-df04-4d00-b43b-00d3646ad83b)
 
 A mensagem de retorno indica que você está na branch *release, que é a nossa principal, no entanto por motivos de organização de código, commit e revisões, esta branch é impossível de subir commit diretamente, você deve criar uma branch própria para isso.
+
+Siga para o próximo passo [aqui](https://github.com/WelcomeToTheDjango/VotaExpress/wiki/Criando-sua-pr%C3%B3pria-branch)

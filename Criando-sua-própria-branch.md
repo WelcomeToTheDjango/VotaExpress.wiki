@@ -1,6 +1,6 @@
 ### Pré-requisitos
 
-Para estar vendo esse artigo você deve já ter visto como fazer o clone do nosso repositório VotaExpress, caso contrário visite o artigo aqui.
+Para estar vendo esse artigo você deve já ter visto como fazer o clone do nosso repositório VotaExpress, caso contrário visite o artigo [aqui](https://github.com/WelcomeToTheDjango/VotaExpress/wiki/Como-contribuir-no-projeto%3F).
 
 ### Selecionando branch de desenvolvimento
 
